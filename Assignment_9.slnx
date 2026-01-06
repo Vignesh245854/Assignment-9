@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Animal3/Animal3.csproj" />
+  <Project Path="Animals/Animals.csproj" />
+  <Project Path="Hierarchy/Hierarchy.csproj" />
+  <Project Path="IMammal/IMammal.csproj" />
+  <Project Path="Interfaces/Interfaces.csproj" />
+</Solution>
